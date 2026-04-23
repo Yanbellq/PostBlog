@@ -1,0 +1,15 @@
+{
+  "style": "default",
+  "rsc": true,
+  "tsx": true,
+  "tailwind": {
+    "config": "tailwind.config.js",
+    "css": "app/(routes)/tailwind.css",
+    "baseColor": "slate",
+    "cssVars": true
+  },
+  "aliases": {
+    "components": "@/shared",
+    "utils": "@/shared/lib/utils"
+  }
+}
